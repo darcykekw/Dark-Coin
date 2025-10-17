@@ -1,0 +1,65 @@
+{
+  "dark": {
+    "fileFormatVersion": 6,
+    "address": "0xd3be679f783b9880000f571b001e9d950045207a3346aed9c94d7e72cd34e989",
+    "name": "dark",
+    "friends": [],
+    "structs": {
+      "DARK": {
+        "abilities": {
+          "abilities": [
+            "Drop"
+          ]
+        },
+        "typeParameters": [],
+        "fields": [
+          {
+            "name": "dummy_field",
+            "type": "Bool"
+          }
+        ]
+      }
+    },
+    "exposedFunctions": {
+      "mint": {
+        "visibility": "Public",
+        "isEntry": true,
+        "typeParameters": [],
+        "parameters": [
+          {
+            "MutableReference": {
+              "Struct": {
+                "address": "0x2",
+                "module": "coin",
+                "name": "TreasuryCap",
+                "typeArguments": [
+                  {
+                    "Struct": {
+                      "address": "0xd3be679f783b9880000f571b001e9d950045207a3346aed9c94d7e72cd34e989",
+                      "module": "dark",
+                      "name": "DARK",
+                      "typeArguments": []
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "U64",
+          "Address",
+          {
+            "MutableReference": {
+              "Struct": {
+                "address": "0x2",
+                "module": "tx_context",
+                "name": "TxContext",
+                "typeArguments": []
+              }
+            }
+          }
+        ],
+        "return": []
+      }
+    }
+  }
+}
